@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>متجر بيس | شحن كوينز eFootball</title>
+<meta name="description" content="اختار باقة كوينز eFootball وابعت طلبك على واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--night:#04150f;--turf:#0a2a1c;--line:#ffffff24;--chalk:#f4fff8;--mute:#a5c4b4;--gold:#ffd23f;--lime:#4dff9a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night) repeating-linear-gradient(90deg,transparent 0 80px,#ffffff05 80px 160px);color:var(--chalk);font-family:Alexandria,Tahoma,sans-serif;line-height:1.7;padding-bottom:100px}
+.wrap{max-width:960px;margin:auto;padding:0 18px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem}
+.btn{display:inline-block;border:0;border-radius:999px;background:var(--gold);color:#1c1500;font:800 1rem Alexandria,Tahoma,sans-serif;padding:13px 26px;cursor:pointer;text-align:center}
+.ghost{background:none;color:var(--chalk);border:1.5px solid var(--line);padding:8px 18px;font-size:.85rem}
+.hero{position:relative;overflow:hidden;text-align:center;border:2px solid var(--line);border-radius:28px;padding:56px 18px;background:radial-gradient(ellipse at 50% -10%,#2b8a5c,var(--turf) 60%,var(--night))}
+.hero:before,.hero:after{content:"";position:absolute;pointer-events:none;border:2px solid var(--line)}
+.hero:before{width:340px;height:340px;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero:after{top:50%;left:0;right:0;border-width:1px 0 0}
+.hero>*{position:relative;z-index:1}
+h1{font-size:clamp(2rem,8vw,3.8rem);font-weight:900;line-height:1.35;text-shadow:0 4px 24px #000a}
+.hero p{margin:12px 0 24px;color:#dff7ea}
+h2{font-size:1.5rem;font-weight:900;margin:52px 0 16px}
+.packs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.packs{grid-template-columns:repeat(4,1fr)}}
+.pack{background:linear-gradient(160deg,#123d2a,#081f16);border:2px solid var(--line);border-radius:20px;padding:20px 8px;color:var(--chalk);font-family:inherit;cursor:pointer;transition:.2s}
+.pack:hover{border-color:var(--gold);transform:translateY(-3px)}
+.pack b{display:block;font-size:1.9rem;font-weight:900;color:var(--gold)}
+.pack small{display:block;color:var(--mute);font-size:.75rem}
+.pack[aria-pressed=true]{border-color:var(--lime);background:#14563a;box-shadow:0 0 0 4px #4dff9a33}
+.coin{width:46px;height:46px;margin:0 auto 6px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,var(--gold) 50%,#b77d00);border:3px double #7a5200}
+.ticket{background:var(--turf);border:2px solid var(--line);border-radius:24px;padding:22px}
+.picked{font-weight:800;color:var(--lime);margin-bottom:14px}
+label{display:block;font-size:.9rem;color:var(--mute)}
+input,select{width:100%;margin:4px 0 14px;padding:13px;border-radius:12px;border:1.5px solid var(--line);background:var(--night);color:var(--chalk);font:inherit}
+#msg{color:#ff9d9d;font-weight:700;min-height:1.7em}
+.full{width:100%}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;list-style-position:inside}
+.steps li{border-top:3px solid var(--gold);padding-top:10px;font-weight:600}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:800}
+footer{margin-top:52px;text-align:center;color:var(--mute);font-size:.82rem}
+.bar{position:fixed;inset:auto 0 0;background:#062016f2;border-top:2px solid var(--gold);padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:none;justify-content:space-between;align-items:center;gap:10px;z-index:5;font-weight:800}
+.bar.on{display:flex}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="#">
+    <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l20 8v14c0 12-9 19-20 22C13 43 4 36 4 24V10z" fill="#0a2a1c" stroke="#ffd23f" stroke-width="3"/><circle cx="24" cy="23" r="11" fill="#ffd23f"/><path d="M24 16l6.5 4.7-2.5 7.6h-8l-2.5-7.6z" fill="#04150f"/></svg>
+    متجر بيس
+  </a>
+  <a class="btn ghost" href="https://wa.me/201103233412" target="_blank" rel="noopener">كلم الدعم</a>
+</nav>
+
+<header class="hero">
+  <h1>اشحن كوينزك<br>وابني فريق أحلامك</h1>
+  <p>اختار الباقة، وابعت طلبك على واتساب.</p>
+  <a class="btn" href="#shop">اختار باقتك</a>
+</header>
+
+<h2 id="shop">باقات الكوينز</h2>
+<div class="packs" id="packs"></div>
+
+<h2 id="order">طلبك</h2>
+<form class="ticket" id="form" novalidate>
+  <div class="picked" id="pick" aria-live="polite">لسه مختارتش باقة.</div>
+  <label>اسمك<input id="name" autocomplete="name"></label>
+  <label>جهازك<select id="dev"><option>أندرويد</option><option>آيفون</option><option>بلايستيشن</option><option>كمبيوتر</option></select></label>
+  <label>طريقة الدفع<select id="pay"><option>فودافون كاش</option><option>إنستاباي</option></select></label>
+  <div id="msg" role="alert"></div>
+  <button class="btn full">ابعت الطلب على واتساب</button>
+  <label style="margin-top:12px;text-align:center">متكتبش الباسورد في الطلب.</label>
+</form>
+
+<h2>إزاي تطلب؟</h2>
+<ol class="steps">
+  <li>اختار الباقة</li><li>اكتب بياناتك</li><li>ابعت الطلب على واتساب</li><li>أكد السعر والدفع واستلم طلبك</li>
+</ol>
+
+<h2>أسئلة شائعة</h2>
+<details><summary>طرق الدفع إيه؟</summary><p>فودافون كاش وإنستاباي.</p></details>
+<details><summary>هستلم إمتى؟</summary><p>بنتفق على الميعاد معاك على واتساب.</p></details>
+<details><summary>السعر كام؟</summary><p>بنأكد معاك السعر على واتساب قبل الدفع.</p></details>
+
+<footer>متجر مستقل وغير تابع لشركة Konami.</footer>
+</div>
+
+<div class="bar" id="bar"><span id="barText"></span><a class="btn" href="#order">أكمل الطلب</a></div>
+
+<script>
+// عدّل الباقات من هنا. حط السعر بالجنيه مكان null علشان يظهر
+const PACKS=[[130,null],[300,null],[550,null],[1040,null],[2130,null],[3250,null],[5700,null],[12800,null]];
+const ORDER_PHONE="201129715992";
+const $=id=>document.getElementById(id);
+let item="";
+PACKS.forEach(([coins,price])=>{
+  const b=document.createElement("button");
+  b.type="button";b.className="pack";b.setAttribute("aria-pressed","false");
+  b.innerHTML=`<div class="coin"></div><b>${coins}</b>كوينز<small>${price?price+" جنيه":"السعر على واتساب"}</small>`;
+  b.onclick=()=>{
+    document.querySelectorAll(".pack").forEach(p=>p.setAttribute("aria-pressed","false"));
+    b.setAttribute("aria-pressed","true");
+    item="شحن "+coins+" كوينز"+(price?" ("+price+" جنيه)":"");
+    $("pick").textContent="اخترت: "+item;
+    $("barText").textContent=coins+" كوينز";
+    $("bar").classList.add("on");
+    $("msg").textContent="";
+  };
+  $("packs").appendChild(b);
+});
+$("form").onsubmit=e=>{
+  e.preventDefault();
+  const name=$("name").value.trim();
+  if(!item){$("msg").textContent="اختار باقة الأول.";return}
+  if(!name){$("msg").textContent="اكتب اسمك.";$("name").focus();return}
+  const text=["طلب جديد",item,"الاسم: "+name,"الجهاز: "+$("dev").value,"الدفع: "+$("pay").value].join("\n");
+  const url="https://wa.me/"+ORDER_PHONE+"?text="+encodeURIComponent(text);
+  if(!window.open(url,"_blank"))location.href=url;
+};
+new IntersectionObserver(([x])=>$("bar").style.visibility=x.isIntersecting?"hidden":"visible").observe($("form"));
+</script>
+</body>
+</html>
